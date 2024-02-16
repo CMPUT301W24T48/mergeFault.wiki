@@ -5,6 +5,8 @@ https://github.com/CMPUT301W24T48/mergeFault/blob/main/doc/UI/UI_Mockup.png
 ![](https://github.com/CMPUT301W24T48/mergeFault/blob/main/doc/UI/UI_Mockup.png)
 
 ## Storyboard
+https://github.com/CMPUT301W24T48/mergeFault/blob/main/doc/Storyboard/storyboard.png
+![](https://github.com/CMPUT301W24T48/mergeFault/blob/main/doc/Storyboard/storyboard.png?raw=true)
 
 ### Citation for Software Used:
 Utilized [Figma](https://www.figma.com/) to create mockups.
