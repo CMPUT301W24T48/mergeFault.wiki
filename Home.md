@@ -19,6 +19,6 @@ This is the wiki for the CMPUT 301 project made by Team 48 during the Winter 202
    * [Product Backlog](https://github.com/CMPUT301W24T48/mergeFault/issues)
    * [User Interface Mockups and Storyboard Sequences](https://github.com/CMPUT301W24T48/mergeFault/wiki/User-Interface-Mockups-and-Storyboard-Sequences)
 * Part 3
-   * Updated CRC Cards
+   * [Updated-CRC-Cards (Object-Oriented Analysis)](https://github.com/CMPUT301W24T48/mergeFault/wiki/Updated-CRC-Cards-for-part-3)
    * Updated UI Mockup and Storyboard Sequences
    * UML Diagram
