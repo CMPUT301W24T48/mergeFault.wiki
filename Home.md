@@ -24,5 +24,5 @@ This is the wiki for the CMPUT 301 project made by Team 48 during the Winter 202
    * [UML Diagram](https://github.com/CMPUT301W24T48/mergeFault/wiki/Final-UML-Diagram)
 * Part 4
    * Final CRC-Cards
-   * Final UI Mockup and Storyboard Sequences
+   * [Final UI Mockup and Storyboard Sequences](https://github.com/CMPUT301W24T48/mergeFault/wiki/Updated-User-Interface-Mockups-and-Storyboard-Sequences-for-Part-4)
    * [Final UML Diagram](https://github.com/CMPUT301W24T48/mergeFault/wiki/Final-UML-Diagram)
